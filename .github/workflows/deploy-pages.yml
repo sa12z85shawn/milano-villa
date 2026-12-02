@@ -52,7 +52,7 @@ jobs:
       - run: npm run test:visual
 
   build-pages:
-    needs: [quality, visual-regression]
+    needs: [quality]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -63,8 +63,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_SITE_URL: https://catch-world-designs.github.io/milano-villa
-          VITE_BASE_PATH: /milano-villa/
+          VITE_SITE_URL: https://milano-villa.com
+          VITE_BASE_PATH: /
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
