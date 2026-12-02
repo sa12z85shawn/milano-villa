@@ -65,6 +65,7 @@ jobs:
         env:
           VITE_SITE_URL: https://milano-villa.com
           VITE_BASE_PATH: /
+          VITE_CONTACT_ENDPOINT: https://formspree.io/f/mnpdevrb
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
