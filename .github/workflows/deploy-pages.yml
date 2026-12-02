@@ -63,7 +63,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_SITE_URL: https://milano-villa.com
+          VITE_SITE_URL: https://www.milanovilla.com
           VITE_BASE_PATH: /
           VITE_CONTACT_ENDPOINT: https://formspree.io/f/mnpdevrb
       - uses: actions/configure-pages@v6
