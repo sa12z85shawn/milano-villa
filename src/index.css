@@ -494,3 +494,59 @@ select.field-input {
 .hide-scrollbar {
   scrollbar-width: none;
 }
+
+
+/* ── Readability adjustments ─────────────────────────── */
+
+body {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6, .display {
+  font-weight: 400;
+}
+
+.body-copy {
+  font-weight: 400;
+  font-size: 1rem;
+  color: color-mix(in srgb, var(--color-ink) 86%, transparent);
+}
+
+.body-copy-lg {
+  font-weight: 400;
+  font-size: 1.125rem;
+  color: color-mix(in srgb, var(--color-ink) 88%, transparent);
+}
+
+.label {
+  font-size: 0.6875rem;
+}
+
+.nav-link {
+  font-size: 0.6875rem;
+}
+
+@media (min-width: 768px) {
+  .body-copy { font-size: 1.0625rem; }
+  .body-copy-lg { font-size: 1.1875rem; }
+  .label { font-size: 0.75rem; }
+  .nav-link { font-size: 0.75rem; }
+}
+
+@layer utilities {
+  .font-light { font-weight: 400; }
+  .text-ink\/30, .text-ink\/35, .text-ink\/40, .text-ink\/45 {
+    color: color-mix(in srgb, var(--color-ink) 62%, transparent);
+  }
+  .text-ink\/50, .text-ink\/55, .text-ink\/60, .text-ink\/65 {
+    color: color-mix(in srgb, var(--color-ink) 74%, transparent);
+  }
+  .text-ivory\/30, .text-ivory\/35, .text-ivory\/40, .text-ivory\/45,
+  .text-ivory\/50, .text-ivory\/55, .text-ivory\/60, .text-ivory\/65 {
+    color: color-mix(in srgb, var(--color-ivory) 80%, transparent);
+  }
+  .text-gold, .text-gold\/70 {
+    color: #8f6f3e;
+  }
+}
